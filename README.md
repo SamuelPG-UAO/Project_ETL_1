@@ -1,7 +1,8 @@
 # ETL Pipeline – Análisis de Condiciones de Vida y Pobreza
 
 # Descripción del Proyecto
-Dentro de este repositorio se encontrará todo el proyecto a desarrollar dentro de la clase de ETL con una **evaluación del Índice de Pobreza Multidimensional en Colombia – 2023** Autores: Juan Pablo Coll Muriel Miguel Ángel Echeverry Fernández Samuel Peña García
+Dentro de este repositorio se encontrará todo el proyecto a desarrollar dentro de la clase de ETL con una **evaluación del Índice de Pobreza Multidimensional en Colombia – 2023** 
+Autores: Juan Pablo Coll Muriel Miguel Ángel Echeverry Fernández Samuel Peña García
 
 Objetivo del Proyecto Este proyecto tiene como finalidad realizar una evaluación estadística y estructurada del Índice de Pobreza Multidimensional (IPM) en Colombia para el año 2023, utilizando datos oficiales del DANE.
 
